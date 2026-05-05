@@ -8,7 +8,6 @@
 - 💡 Currently learning: **Web Development & Programming**
 - 🚀 Goal: Become a skilled developer & build impactful projects
 - 🎯 Focused on improving skills every single day
-- ⚡ Fun fact: I love turning ideas into reality!
 
 ---
 
