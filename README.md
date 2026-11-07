@@ -13,7 +13,7 @@
 
 🛠️ **Tech Stack**
 ```bash
-💻 Languages:  Python | Java (learning)
+💻 Languages:  Python | C | C++ | Java (learning)| REACT | Node.js |
 🌐 Web: HTML | CSS | JavaScript
 🛢️ Database: MySQL (basic)
 ⚙️ Tools: Git | GitHub | VS Code
